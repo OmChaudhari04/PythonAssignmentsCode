@@ -1,0 +1,12 @@
+def Square(num):
+    result = num * num
+    return result
+
+def main():
+    a = int(input("Enter the number: "))
+    
+    result = Square(a)
+    print("Square is:", result)
+
+if __name__ == "__main__":
+    main()

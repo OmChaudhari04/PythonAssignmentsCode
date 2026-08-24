@@ -1,0 +1,14 @@
+def Div(num):
+    if num % 3 == 0 and num % 5 == 0:
+        return "yes"
+    else:
+        return "no"
+
+def main():
+    a = int(input("Enter the number: "))
+    
+    result = Div(a)
+    print("The number ",a," is divisible by 3 and 5 (y/n):", result)
+
+if __name__ == "__main__":
+    main()

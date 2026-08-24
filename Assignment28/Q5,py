@@ -1,0 +1,18 @@
+def main ():
+    try: 
+        fobj = open("Demo.txt","r")
+        for i in fobj:
+
+            if ("word" in i):
+                print("Word exists!!!")
+
+              
+
+
+
+    except FileNotFoundError as fobj:
+        print("File is not present in current directory")    
+
+
+if __name__ == "__main__":
+    main()    

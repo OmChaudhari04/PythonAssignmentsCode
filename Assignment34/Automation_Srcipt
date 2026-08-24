@@ -1,0 +1,28 @@
+import os,sys,smtplib,multiprocessing,psutil,getpass
+
+def ProcessInfo():
+    pid = os.getpid()
+    name = psutil.Process(pid).name()
+    user = getpass.getuser()
+    #print(f"PID :",pid)
+    #print(f"Name :",name)
+    #print(f"Username :",user)
+    ProcInfo(pid,name,user)
+
+
+def ProcInfo():
+    for proc in psutil.process_iter(['pid','name','username']):
+        pid = proc.info['pid']
+        name = proc.info['name']
+        username = proc.info['username']
+        print(f"PID :",pid)
+        print(f"Name :",name)
+        print(f"Username :",username)    
+
+def main():
+    #ProcessInfo()
+    ProcInfo()
+    
+
+if __name__ == "__main__":
+    main()
